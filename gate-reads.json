@@ -1,0 +1,11 @@
+{
+  "kind": "gateReads",
+  "landingAnnouncements": false,
+  "_": "Public companion wrapper over KuzuDB. Landing announcements stay on the workspace private channel; run.ps1 builds Kuzu.Net.slnx.",
+  "reads": [],
+  "notRead": [],
+  "builds": [
+    "Kuzu.Net.slnx"
+  ],
+  "notBuilt": []
+}
